@@ -33,4 +33,4 @@ Most of my code is in private client repositories.
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/ehabkamalfayez) · [Upwork](https://www.upwork.com/freelancers/~01c2545139dfd1b647) · ehab.k.fayez@gmail.com
+[ehab-kamal.com](https://ehab-kamal.com) · [LinkedIn](https://linkedin.com/in/ehabkamalfayez) · [Upwork](https://www.upwork.com/freelancers/~01c2545139dfd1b647) · ehab.k.fayez@gmail.com
